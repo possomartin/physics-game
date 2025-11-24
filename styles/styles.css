@@ -1,0 +1,31 @@
+.container
+{
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    height: 100%;
+
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid black;
+}
+
+.controls
+{
+    display: flex;
+    flex-direction: row;
+
+    gap: 2em;
+    align-items: center;
+    justify-content: center;
+}
+
+.frame
+{
+    margin: 2em 0px;
+    border: 1px solid black;
+
+    box-shadow: 2px 1px 12px 0px black;
+}
